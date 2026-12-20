@@ -36,6 +36,23 @@ aside.nav{border-right:1px solid var(--line);padding:22px 14px;display:flex;flex
 .nav button.nl.on{background:var(--accBg);color:var(--accT);font-weight:600}
 .nav svg{width:20px;height:20px;flex:none}
 .badge{margin-left:auto;min-width:22px;height:22px;padding:0 6px;border-radius:11px;background:var(--acc);color:var(--accInk);font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.profw{display:flex;align-items:center;gap:6px;margin:-6px 0 14px}.profw .seg.prof{margin:0;flex:1}
+.pen{flex:none;width:34px;height:34px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--ink2);cursor:pointer;font-size:15px}
+.pen:hover{color:var(--ink);border-color:var(--accB)}
+.renbox{display:flex;flex-direction:column;gap:8px;padding:12px;margin:-4px 0 14px;border:1px solid var(--accB);border-radius:12px;background:var(--card)}
+.renbox input{height:38px}
+.keyok{color:var(--ok);font-weight:600;font-size:14px}
+.setsum{display:flex;flex-wrap:wrap;gap:8px;margin:-4px 0 16px}
+.setsum span{padding:6px 12px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:13px;color:var(--ink2)}
+details.adv>summary{list-style:none;display:flex;align-items:center;gap:12px;cursor:pointer}
+details.adv>summary::-webkit-details-marker{display:none}
+details.adv>summary .ar{margin-left:auto;color:var(--mut);transition:transform .15s}
+details.adv[open]>summary .ar{transform:rotate(180deg)}
+details.adv .about{display:flex;flex-direction:column;gap:8px;margin-top:6px}
+h3.sub{font-size:14px;margin:10px 0 0;color:var(--ink)}
+.pill.bad{background:var(--badBg);color:var(--bad);border-color:var(--badB)}
+.pv label input{flex:none}.pv label small{font-size:11px;white-space:nowrap;margin-left:auto}
+.impto{gap:4px;font-size:13px}.impto .sel{min-width:120px}
 .navfoot .ver{font-size:11px;opacity:.75}
 .navfoot{margin-top:auto;display:flex;flex-direction:column;gap:10px;padding:0 8px;font-size:12px;color:var(--mut)}
 .seg{display:flex;background:var(--soft);border-radius:10px;padding:3px;gap:3px}
@@ -288,7 +305,7 @@ select.sel{height:34px;border-radius:8px;border:1px solid var(--line);background
  aside.nav{position:fixed;left:0;right:0;bottom:0;top:auto;height:auto;z-index:12;flex-direction:row;justify-content:space-around;gap:0;padding:4px 2px calc(6px + env(safe-area-inset-bottom));border-right:0;border-top:1px solid var(--line);background:var(--card)}
  body[data-theme=film] aside.nav{padding-right:2px;background:#1A171E}
  body[data-theme=film] aside.nav::after{display:none}
- aside.nav .brand,aside.nav .seg.prof,aside.nav .navfoot,.nav button.nl[data-v=stats],.nav button.nl[data-v=data]{display:none}
+ aside.nav .brand,aside.nav .seg.prof,aside.nav .profw,aside.nav .renbox,aside.nav .navfoot,.nav button.nl[data-v=stats],.nav button.nl[data-v=data]{display:none}
  .nav button.nl{flex:1;flex-direction:column;gap:2px;height:56px;padding:4px 2px;font-size:11px;justify-content:center;position:relative;text-align:center}
  .nav button.nl svg{width:22px;height:22px}
  .nav button.nl .badge{position:absolute;top:2px;right:calc(50% - 22px);margin:0;min-width:18px;height:18px;font-size:11px}
@@ -319,6 +336,8 @@ select.sel{height:34px;border-radius:8px;border:1px solid var(--line);background
  .li{flex-wrap:wrap;gap:10px}
  .pv{grid-template-columns:repeat(2,minmax(0,1fr))}
  .ddb{max-height:60vh}
+ .ddb .pv{grid-template-columns:1fr 1fr!important}
+ .mobonly .renbox{margin:10px 0 4px}
  .sites{padding:10px}
  .sform input{flex:1 1 100%}
  .mtop{display:flex;align-items:center;justify-content:space-between;gap:10px}
@@ -339,7 +358,7 @@ select.sel{height:34px;border-radius:8px;border:1px solid var(--line);background
  body[data-theme=film] .hero-cap{display:none}
 }
 </style>
-<script src="app1.js?v=1.7"></script>
-<script src="app2.js?v=1.7"></script>
+<script src="app1.js?v=1.8"></script>
+<script src="app2.js?v=1.8"></script>
 </body>
 </html>
