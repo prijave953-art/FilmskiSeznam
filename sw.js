@@ -1,5 +1,5 @@
 // Shrani samo ogrodje aplikacije, da se odpre hitro; podatki o filmih vedno pridejo z interneta.
-const C='filmski-seznam-v1';
+const C='filmski-seznam-1.5';
 const SHELL=['./','index.html','app1.js','app2.js','manifest.webmanifest','icon.svg'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(SHELL)));self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k)))));self.clients.claim()});
