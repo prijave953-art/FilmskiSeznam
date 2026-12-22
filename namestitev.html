@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filmski seznam – namestitev</title>
+<meta name="theme-color" content="#16131A">
+<link rel="icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&family=Bebas+Neue&display=swap">
+<style>
+:root{--bg:#16131A;--card:#1F1B24;--line:#34303B;--ink:#F3EEE6;--ink2:#BDB5AA;--acc:#F2B544;--accInk:#1A1408;--accBg:rgba(242,181,68,.14);--ok:#9BD58F}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(120% 60% at 50% 0,#2A2340 0,var(--bg) 60%);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;min-height:100vh}
+.wrap{max-width:860px;margin:0 auto;padding:32px 20px 60px}
+.sign{display:inline-block;position:relative;margin:18px;padding:6px 26px 2px;background:#0E0C10;border-radius:10px;font:48px/1.05 "Bebas Neue","Space Grotesk",sans-serif;letter-spacing:.04em;color:#FFE7B3;text-shadow:0 0 18px rgba(255,200,100,.45)}
+.sign::before{content:"";position:absolute;inset:-18px;border-radius:4px;padding:12px;background:radial-gradient(circle,#FFE2A0 0 2.3px,rgba(255,200,100,.25) 2.9px,transparent 3.6px) 0 0/12px 12px round;-webkit-mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+p.lead{color:var(--ink2);font-size:17px;max-width:620px}
+.open{display:inline-flex;align-items:center;gap:10px;margin:8px 0 26px;padding:14px 24px;border-radius:12px;background:var(--acc);color:var(--accInk);font-weight:700;font-size:17px;text-decoration:none;box-shadow:0 6px 20px rgba(242,181,68,.3)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:8px 0 26px}.btns .open{margin:0}
+.share{height:52px;padding:0 20px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 16px Inter,sans-serif;cursor:pointer}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#000;color:#fff;padding:10px 16px;border-radius:10px;font-size:14px;opacity:0;transition:opacity .2s}.toast.on{opacity:1}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tabs button{height:42px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer}
+.tabs button.on{background:var(--acc);border-color:var(--acc);color:var(--accInk)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin-bottom:16px}
+.card h2{font:700 22px "Space Grotesk",sans-serif;margin:0 0 12px}
+ol{margin:0;padding:0;list-style:none;counter-reset:s;display:flex;flex-direction:column;gap:12px}
+ol li{counter-increment:s;display:flex;gap:14px;align-items:flex-start}
+ol li::before{content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;background:var(--accBg);color:var(--acc);font-weight:700;display:flex;align-items:center;justify-content:center}
+.sec[hidden]{display:none}
+.note{color:var(--ink2);font-size:14px}
+.note b{color:var(--ink)}
+h3{font:700 17px "Space Grotesk",sans-serif;margin:0 0 8px}
+footer{margin-top:30px;color:var(--ink2);font-size:13px}
+@media(max-width:600px){.sign{font-size:38px}.card{padding:18px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <div class="sign">Filmski seznam</div>
+ <p class="lead">Seznam filmov in serij, ki jih gledaš ali želiš gledati – z novimi epizodami, predlogi za nocoj in platformami. Namestiš ga kot aplikacijo na telefon ali računalnik, brezplačno in brez trgovine z aplikacijami.</p>
+ <div class="btns"><a class="open" href="./">🎬 Odpri Filmski seznam</a><button class="share" id="shareBtn">🔗 Deli to aplikacijo</button></div>
+
+ <div class="tabs" role="tablist">
+  <button data-o="android">Android</button>
+  <button data-o="ios">iPhone</button>
+  <button data-o="pc">PC / Mac</button>
+ </div>
+
+ <div class="card sec" data-o="android">
+  <h2>Android telefon</h2>
+  <ol>
+   <li><span>Odpri <b>prijave953-art.github.io/FilmskiSeznam</b> v brskalniku <b>Chrome</b> (ali klikni zgornji gumb).</span></li>
+   <li><span>Zgoraj desno pritisni <b>⋮</b> (tri pike).</span></li>
+   <li><span>Izberi <b>Dodaj na začetni zaslon</b> ali <b>Namesti aplikacijo</b>.</span></li>
+   <li><span>Potrdi z <b>Namesti</b>. Ikona Filmski seznam se pojavi med aplikacijami.</span></li>
+  </ol>
+ </div>
+
+ <div class="card sec" data-o="ios">
+  <h2>iPhone / iPad</h2>
+  <ol>
+   <li><span>Odpri <b>prijave953-art.github.io/FilmskiSeznam</b> v <b>Safariju</b>.</span></li>
+   <li><span>Spodaj pritisni <b>Deli</b> (kvadrat s puščico navzgor).</span></li>
+   <li><span>Pomakni se navzdol in izberi <b>Dodaj na začetni zaslon</b>.</span></li>
+   <li><span>Pritisni <b>Dodaj</b>. Ikona se pojavi na začetnem zaslonu.</span></li>
+  </ol>
+ </div>
+
+ <div class="card sec" data-o="pc">
+  <h2>Računalnik (Windows ali Mac)</h2>
+  <ol>
+   <li><span>Odpri <b>prijave953-art.github.io/FilmskiSeznam</b> v <b>Edge</b> ali <b>Chrome</b>.</span></li>
+   <li><span><b>Edge:</b> zgoraj desno <b>⋯</b> → <b>Aplikacije</b> → <b>Namesti to spletno mesto kot aplikacijo</b>.</span></li>
+   <li><span><b>Chrome:</b> klikni ikono za namestitev desno v naslovni vrstici (zaslon s puščico) in nato <b>Namesti</b>.</span></li>
+   <li><span>Aplikacija je v meniju Start (oz. v mapi Aplikacije na Macu). Z desnim klikom jo lahko pripneš v opravilno vrstico.</span></li>
+  </ol>
+ </div>
+
+ <div class="card">
+  <h3>Po namestitvi</h3>
+  <p class="note">Za podatke o filmih aplikacija potrebuje brezplačen <b>TMDB ključ</b> – vpišeš ga v <b>Nastavitvah</b>, kjer piše tudi, kako ga dobiš. Lahko pa uvoziš kopijo, ki ti jo pošlje nekdo, ki aplikacijo že uporablja (<b>Moji podatki → Uvozi kopijo</b>).</p>
+  <p class="note">Tvoj seznam je shranjen samo na tvoji napravi. Med napravami ga preneseš z <b>Moji podatki → Pošlji na drugo napravo</b>.</p>
+ </div>
+
+ <footer>© 2026 prijave953-art · Podatki o filmih: TMDB (themoviedb.org). Ta aplikacija uporablja TMDB API, vendar je TMDB ne podpira in ne potrjuje.</footer>
+</div>
+<script>
+(function(){
+ var u=navigator.userAgent||'',os=/iPhone|iPad|iPod/.test(u)?'ios':/Android/.test(u)?'android':'pc';
+ function show(o){document.querySelectorAll('.sec').forEach(function(s){s.hidden=s.dataset.o!==o});document.querySelectorAll('.tabs button').forEach(function(b){b.classList.toggle('on',b.dataset.o===o)})}
+ document.querySelectorAll('.tabs button').forEach(function(b){b.addEventListener('click',function(){show(b.dataset.o)})});
+ show(os);
+ var URL_='https://prijave953-art.github.io/FilmskiSeznam/namestitev.html',MSG='Živjo! Pošiljam ti Filmski seznam – aplikacijo za filme in serije: kaj gledaš, nove epizode in predlogi za nocoj. Brezplačna je in se namesti brez trgovine z aplikacijami.\n\nOdpri: https://prijave953-art.github.io/FilmskiSeznam/\n\nNamestitev:\n• Android (Chrome): ⋮ → Dodaj na začetni zaslon / Namesti aplikacijo\n• iPhone (Safari): Deli → Dodaj na začetni zaslon\n• PC (Edge ali Chrome): ⋯ → Aplikacije → Namesti to spletno mesto kot aplikacijo\n\nPodrobna navodila s koraki: '+'https://prijave953-art.github.io/FilmskiSeznam/namestitev.html',T=document.createElement('div');T.className='toast';document.body.appendChild(T);
+ function toast(m){T.textContent=m;T.classList.add('on');setTimeout(function(){T.classList.remove('on')},2500)}
+ function copy(){var x=document.createElement('textarea');x.value=MSG;document.body.appendChild(x);x.select();try{document.execCommand('copy')}catch(e){}x.remove();toast('Sporočilo kopirano – prilepi ga v sporočilo')}
+ document.getElementById('shareBtn').addEventListener('click',function(){
+  if(navigator.share){navigator.share({title:'Filmski seznam',text:MSG}).catch(function(e){if(!e||e.name!=='AbortError')copy()})}
+  else if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(MSG).then(function(){toast('Sporočilo kopirano – prilepi ga v sporočilo')},copy)}else copy();
+ });
+})();
+</script>
+</body>
+</html>

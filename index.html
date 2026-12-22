@@ -52,6 +52,18 @@ details.adv .about{display:flex;flex-direction:column;gap:8px;margin-top:6px}
 h3.sub{font-size:14px;margin:10px 0 0;color:var(--ink)}
 .pill.bad{background:var(--badBg);color:var(--bad);border-color:var(--badB)}
 .pv label input{flex:none}.pv label small{font-size:11px;white-space:nowrap;margin-left:auto}
+.inst .seg{align-self:flex-start}.inst .seg button{white-space:nowrap!important;flex:none}
+ol.isteps{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px;font-size:14px;line-height:1.45}
+ol.isteps li::marker{color:var(--accT);font-weight:700}
+a.btn{text-decoration:none;display:inline-flex;align-items:center}
+.msgprev summary{cursor:pointer;font-size:13px;color:var(--ink2)}
+.msgprev pre{white-space:pre-wrap;font:13px/1.45 Inter,sans-serif;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0 0;color:var(--ink)}
+a.sopt{text-decoration:none}
+.sendbox{display:flex;flex-direction:column;gap:10px;padding:14px;border:1px solid var(--accB);border-radius:12px;background:var(--card)}
+.sendopts{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}
+.sopt{display:flex;align-items:center;gap:12px;text-align:left;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.sopt:hover{border-color:var(--acc)}
+.sopt .si{font-size:22px}.sopt b{display:block;font-size:14px}.sopt small{display:block;font-size:12px;color:var(--ink2);margin-top:2px}
 .impto{gap:4px;font-size:13px}.impto .sel{min-width:120px}
 .navfoot .ver{font-size:11px;opacity:.75}
 .navfoot{margin-top:auto;display:flex;flex-direction:column;gap:10px;padding:0 8px;font-size:12px;color:var(--mut)}
@@ -287,7 +299,7 @@ select.sel{height:34px;border-radius:8px;border:1px solid var(--line);background
 <section id="detail" aria-label="Podrobnosti"></section>
 </div>
 <div class="toast" id="toast" role="status"></div>
-<input type="file" id="fileIn" accept=".json,.csv,application/json,text/csv" hidden>
+<input type="file" id="fileIn" accept=".json,.txt,.csv,application/json,text/plain,text/csv" hidden>
 
 <style>
 /* TELEFON: meni spodaj, podrobnosti čez cel zaslon, večji cilji za prst */
@@ -358,7 +370,7 @@ select.sel{height:34px;border-radius:8px;border:1px solid var(--line);background
  body[data-theme=film] .hero-cap{display:none}
 }
 </style>
-<script src="app1.js?v=1.8"></script>
-<script src="app2.js?v=1.8"></script>
+<script src="app1.js?v=1.10"></script>
+<script src="app2.js?v=1.10"></script>
 </body>
 </html>
